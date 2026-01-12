@@ -1,4 +1,4 @@
-package da1;
+
 
 public class Student {
     public static void main(String[] args) {
@@ -8,5 +8,8 @@ public class Student {
         System.out.println("Student Name: " + studentName);
         System.out.println("Register Number: " + registerNumber);
 System.out.println("Message: Jenkins–GitHub Integration Successful");
+        System.out.println("Deployment Architecture Experiment");
+
     }
+
 }
